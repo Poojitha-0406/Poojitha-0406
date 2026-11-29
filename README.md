@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Poojitha! 👋
 
-<!--
-**Poojitha-0406/Poojitha-0406** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech ECE Student
 
-Here are some ideas to get you started:
+🌱 Currently learning C and Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Programming and Technology.
+
+🚀 Exploring new skills and working on projects.
+
+### Skills
+- C
+- Python
+- HTML
+- Electronics
+
+### Connect with Me
+- GitHub: @Poojitha-0406
+
+✨ Learning something new every day!
